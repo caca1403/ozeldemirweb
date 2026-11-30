@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-11-29",
+ "guncellendi": "2026-11-30",
  "kaynak": "emlakjet.com",
  "ppm2": {
   "Fatsa": 30018,
@@ -8,12 +8,12 @@
   "Perşembe": 38287,
   "Gülyalı": 44642,
   "Korgan": 23122,
-  "Diğer": 27033
+  "Diğer": 33814
  },
  "ek": {
   "Fatsa": {
    "amortisman": 18,
-   "yasi": 8,
+   "yasi": 7,
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
@@ -200,7 +200,7 @@
     "m2": 30855,
     "yillik": 34.8,
     "ucuz": 2550000,
-    "pahali": 9750000,
+    "pahali": 8250000,
     "tahmin": 11
    },
    {
@@ -208,7 +208,7 @@
     "m2": 30081,
     "yillik": 60.8,
     "ucuz": 1250000,
-    "pahali": 8250000,
+    "pahali": 9750000,
     "tahmin": 9
    },
    {
@@ -223,7 +223,7 @@
     "ad": "Fatih",
     "m2": 27841,
     "yillik": 34.5,
-    "ucuz": 2100000,
+    "ucuz": 2350000,
     "pahali": 6495000,
     "tahmin": 7
    },
@@ -231,7 +231,7 @@
     "ad": "Kurtuluş",
     "m2": 27445,
     "yillik": 40.9,
-    "ucuz": 1250000,
+    "ucuz": 1300000,
     "pahali": 17500000,
     "tahmin": 7
    },
