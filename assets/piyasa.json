@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-01",
+ "guncellendi": "2026-12-03",
  "kaynak": "emlakjet.com",
  "ppm2": {
   "Fatsa": 30018,
@@ -17,19 +17,19 @@
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
-     "a": 34757,
+     "a": 34332,
      "t": "unitPrice",
-     "r": 0.3464
+     "r": 0.33
     },
     {
      "l": "Ort. Fiyat",
-     "a": 5039765,
+     "a": 4875144,
      "t": "totalPrice",
      "r": null
     },
     {
      "l": "Ort. Kira",
-     "a": 21648,
+     "a": 21514,
      "t": "totalPrice",
      "r": null
     }
@@ -41,19 +41,19 @@
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
-     "a": 46905,
+     "a": 46574,
      "t": "unitPrice",
-     "r": 0.3081
+     "r": 0.2989
     },
     {
      "l": "Ort. Fiyat",
-     "a": 5394075,
+     "a": 5356010,
      "t": "totalPrice",
      "r": null
     },
     {
      "l": "Ort. Kira",
-     "a": 23972,
+     "a": 23853,
      "t": "totalPrice",
      "r": null
     }
@@ -65,19 +65,19 @@
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
-     "a": 38152,
+     "a": 37567,
      "t": "unitPrice",
-     "r": 0.37
+     "r": 0.349
     },
     {
      "l": "Ort. Fiyat",
-     "a": 4959760,
+     "a": 4883710,
      "t": "totalPrice",
      "r": null
     },
     {
      "l": "Ort. Kira",
-     "a": 22135,
+     "a": 22141,
      "t": "totalPrice",
      "r": null
     }
@@ -89,19 +89,19 @@
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
-     "a": 49033,
+     "a": 49338,
      "t": "unitPrice",
-     "r": 0.4846
+     "r": 0.4938
     },
     {
      "l": "Ort. Fiyat",
-     "a": 6129125,
+     "a": 6019236,
      "t": "totalPrice",
      "r": null
     },
     {
      "l": "Ort. Kira",
-     "a": 26919,
+     "a": 25707,
      "t": "totalPrice",
      "r": null
     }
@@ -113,19 +113,19 @@
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
-     "a": 56976,
+     "a": 55799,
      "t": "unitPrice",
-     "r": 0.3464
+     "r": 0.3186
     },
     {
      "l": "Ort. Fiyat",
-     "a": 5583648,
+     "a": 5468302,
      "t": "totalPrice",
      "r": null
     },
     {
      "l": "Ort. Kira",
-     "a": 16922,
+     "a": 17243,
      "t": "totalPrice",
      "r": null
     }
@@ -137,13 +137,13 @@
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
-     "a": 25234,
+     "a": 23360,
      "t": "unitPrice",
-     "r": 0.0957
+     "r": 0.0143
     },
     {
      "l": "Ort. Fiyat",
-     "a": 3078548,
+     "a": 2803200,
      "t": "totalPrice",
      "r": null
     },
@@ -161,19 +161,19 @@
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
-     "a": 40769,
+     "a": 39995,
      "t": "unitPrice",
-     "r": 0.2355
+     "r": 0.2121
     },
     {
      "l": "Ort. Fiyat",
-     "a": 5096125,
+     "a": 4999375,
      "t": "totalPrice",
      "r": null
     },
     {
      "l": "Ort. Kira",
-     "a": 23095,
+     "a": 24367,
      "t": "totalPrice",
      "r": null
     }
@@ -190,7 +190,7 @@
    {
     "ad": "Dolunay",
     "m2": 36746,
-    "yillik": 34.6,
+    "yillik": 35.8,
     "ucuz": 2250000,
     "pahali": 13500000,
     "tahmin": 11
@@ -198,7 +198,7 @@
    {
     "ad": "Ayazlı",
     "m2": 30855,
-    "yillik": 33.5,
+    "yillik": 35.5,
     "ucuz": 2550000,
     "pahali": 8250000,
     "tahmin": 11
@@ -206,7 +206,7 @@
    {
     "ad": "Evkaf",
     "m2": 30081,
-    "yillik": 56.0,
+    "yillik": 44.7,
     "ucuz": 1250000,
     "pahali": 9750000,
     "tahmin": 9
@@ -214,7 +214,7 @@
    {
     "ad": "Dumlupınar",
     "m2": 29884,
-    "yillik": 42.9,
+    "yillik": 40.6,
     "ucuz": 1990000,
     "pahali": 8750000,
     "tahmin": 11
@@ -222,15 +222,15 @@
    {
     "ad": "Fatih",
     "m2": 27841,
-    "yillik": 33.2,
+    "yillik": 38.6,
     "ucuz": 2350000,
-    "pahali": 6495000,
+    "pahali": 6250000,
     "tahmin": 7
    },
    {
     "ad": "Kurtuluş",
     "m2": 27445,
-    "yillik": 40.9,
+    "yillik": 43.1,
     "ucuz": 1300000,
     "pahali": 17500000,
     "tahmin": 7
@@ -238,15 +238,15 @@
    {
     "ad": "Mustafakemalpaşa",
     "m2": 24898,
-    "yillik": 25.7,
+    "yillik": 21.5,
     "ucuz": 2550000,
-    "pahali": 4690000,
+    "pahali": 4150000,
     "tahmin": 5
    },
    {
     "ad": "Sakarya",
     "m2": 24608,
-    "yillik": 35.2,
+    "yillik": 31.3,
     "ucuz": 1425000,
     "pahali": 10000000,
     "tahmin": 8
