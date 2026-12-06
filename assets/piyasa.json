@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-05",
+ "guncellendi": "2026-12-06",
  "kaynak": "emlakjet.com",
  "ppm2": {
   "Fatsa": 30018,
@@ -8,7 +8,7 @@
   "Perşembe": 38287,
   "Gülyalı": 44642,
   "Korgan": 23122,
-  "Diğer": 30630
+  "Diğer": 33837
  },
  "ek": {
   "Fatsa": {
@@ -192,7 +192,7 @@
     "m2": 36746,
     "yillik": 35.8,
     "ucuz": 2250000,
-    "pahali": 13500000,
+    "pahali": 14500000,
     "tahmin": 11
    },
    {
@@ -207,7 +207,7 @@
     "ad": "Evkaf",
     "m2": 30081,
     "yillik": 44.7,
-    "ucuz": 1250000,
+    "ucuz": 2030000,
     "pahali": 9750000,
     "tahmin": 9
    },
