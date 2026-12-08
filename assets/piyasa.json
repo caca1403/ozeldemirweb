@@ -1,19 +1,19 @@
 {
- "guncellendi": "2026-12-07",
+ "guncellendi": "2026-12-08",
  "kaynak": "emlakjet.com",
  "ppm2": {
-  "Fatsa": 30018,
+  "Fatsa": 34000,
   "Altınordu": 34628,
-  "Ünye": 34334,
-  "Perşembe": 38287,
-  "Gülyalı": 44642,
-  "Korgan": 23122,
-  "Diğer": 33574
+  "Ünye": 37469,
+  "Perşembe": 47174,
+  "Gülyalı": 51685,
+  "Korgan": 23506,
+  "Diğer": 39598
  },
  "ek": {
   "Fatsa": {
    "amortisman": 18,
-   "yasi": 7,
+   "yasi": 9,
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
@@ -37,7 +37,7 @@
   },
   "Altınordu": {
    "amortisman": 17,
-   "yasi": 5,
+   "yasi": 7,
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
@@ -60,8 +60,8 @@
    ]
   },
   "Ünye": {
-   "amortisman": 19,
-   "yasi": 4,
+   "amortisman": 18,
+   "yasi": 6,
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
@@ -84,7 +84,7 @@
    ]
   },
   "Perşembe": {
-   "amortisman": 19,
+   "amortisman": 21,
    "yasi": 5,
    "istat": [
     {
@@ -133,7 +133,7 @@
   },
   "Korgan": {
    "amortisman": 12,
-   "yasi": 12,
+   "yasi": 13,
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
@@ -156,8 +156,8 @@
    ]
   },
   "Diğer": {
-   "amortisman": 16,
-   "yasi": 5,
+   "amortisman": 15,
+   "yasi": 7,
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
@@ -183,82 +183,68 @@
  "mahalle": {
   "Fatsa": [
    {
-    "ad": "Yalıköy",
-    "m2": 51663,
-    "tahmin": 4
-   },
-   {
     "ad": "Dolunay",
-    "m2": 36746,
+    "m2": 42047,
     "yillik": 36.2,
     "ucuz": 2250000,
     "pahali": 14500000,
-    "tahmin": 11
-   },
-   {
-    "ad": "Ayazlı",
-    "m2": 30855,
-    "yillik": 34.0,
-    "ucuz": 2550000,
-    "pahali": 8250000,
-    "tahmin": 11
+    "tahmin": 2
    },
    {
     "ad": "Evkaf",
-    "m2": 30081,
+    "m2": 35764,
     "yillik": 38.4,
     "ucuz": 1970000,
     "pahali": 9750000,
-    "tahmin": 9
+    "tahmin": 2
    },
    {
-    "ad": "Dumlupınar",
-    "m2": 29884,
-    "yillik": 30.8,
-    "ucuz": 1990000,
-    "pahali": 8750000,
-    "tahmin": 11
+    "ad": "Ayazlı",
+    "m2": 35710,
+    "yillik": 34.0,
+    "ucuz": 2550000,
+    "pahali": 8250000,
+    "tahmin": 2
    },
    {
     "ad": "Fatih",
-    "m2": 27841,
+    "m2": 32908,
     "yillik": 40.4,
     "ucuz": 2350000,
     "pahali": 7250000,
-    "tahmin": 7
+    "tahmin": 1
    },
    {
     "ad": "Kurtuluş",
-    "m2": 27445,
+    "m2": 32443,
     "yillik": 39.2,
     "ucuz": 1300000,
     "pahali": 16500000,
-    "tahmin": 7
+    "tahmin": 1
    },
    {
-    "ad": "Bolaman",
-    "m2": 27024
+    "ad": "Dumlupınar",
+    "m2": 31106,
+    "yillik": 30.8,
+    "ucuz": 1990000,
+    "pahali": 8750000,
+    "tahmin": 2
    },
    {
     "ad": "Mustafakemalpaşa",
-    "m2": 24898,
+    "m2": 29689,
     "yillik": 28.8,
     "ucuz": 2550000,
     "pahali": 4150000,
-    "tahmin": 5
+    "tahmin": 1
    },
    {
     "ad": "Sakarya",
-    "m2": 24608,
+    "m2": 25608,
     "yillik": 28.2,
     "ucuz": 1425000,
     "pahali": 10000000,
-    "tahmin": 8
-   },
-   {
-    "ad": "Yapraklı",
-    "m2": 23214,
-    "tahmin": 12
+    "tahmin": 1
    }
   ]
  }
