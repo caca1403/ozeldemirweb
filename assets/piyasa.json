@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-12",
+ "guncellendi": "2026-12-13",
  "kaynak": "emlakjet.com",
  "ppm2": {
   "Fatsa": 34000,
@@ -133,7 +133,7 @@
   },
   "Korgan": {
    "amortisman": 12,
-   "yasi": 13,
+   "yasi": 16,
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
