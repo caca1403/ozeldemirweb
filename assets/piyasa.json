@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-26",
+ "guncellendi": "2026-12-27",
  "kaynak": "emlakjet.com",
  "ppm2": {
   "Fatsa": 34000,
@@ -37,7 +37,7 @@
   },
   "Altınordu": {
    "amortisman": 17,
-   "yasi": 7,
+   "yasi": 8,
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
@@ -210,8 +210,8 @@
     "ad": "Fatih",
     "m2": 32908,
     "yillik": 40.4,
-    "ucuz": 2630000,
-    "pahali": 7250000,
+    "ucuz": 2250000,
+    "pahali": 9000000,
     "tahmin": 1
    },
    {
