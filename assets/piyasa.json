@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-30",
+ "guncellendi": "2026-12-31",
  "kaynak": "emlakjet.com",
  "ppm2": {
   "Fatsa": 34000,
@@ -133,7 +133,7 @@
   },
   "Korgan": {
    "amortisman": 12,
-   "yasi": 13,
+   "yasi": 6,
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
@@ -195,7 +195,7 @@
     "m2": 35764,
     "yillik": 38.4,
     "ucuz": 1250000,
-    "pahali": 9750000,
+    "pahali": 9900000,
     "tahmin": 2
    },
    {
@@ -203,8 +203,7 @@
     "m2": 35710,
     "yillik": 34.0,
     "ucuz": 2550000,
-    "pahali": 8250000,
-    "tahmin": 2
+    "pahali": 8250000
    },
    {
     "ad": "Fatih",
@@ -226,25 +225,22 @@
     "ad": "Dumlupınar",
     "m2": 31106,
     "yillik": 30.8,
-    "ucuz": 1950000,
-    "pahali": 8750000,
-    "tahmin": 2
+    "ucuz": 2200000,
+    "pahali": 8750000
    },
    {
     "ad": "Mustafakemalpaşa",
     "m2": 29689,
     "yillik": 28.8,
     "ucuz": 2590000,
-    "pahali": 5550000,
-    "tahmin": 1
+    "pahali": 5550000
    },
    {
     "ad": "Sakarya",
     "m2": 25608,
     "yillik": 28.2,
     "ucuz": 1425000,
-    "pahali": 10000000,
-    "tahmin": 1
+    "pahali": 10000000
    }
   ]
  }
