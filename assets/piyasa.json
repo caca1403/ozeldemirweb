@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-31",
+ "guncellendi": "2027-01-01",
  "kaynak": "emlakjet.com",
  "ppm2": {
   "Fatsa": 34000,
@@ -187,16 +187,14 @@
     "m2": 42047,
     "yillik": 36.2,
     "ucuz": 2250000,
-    "pahali": 14500000,
-    "tahmin": 2
+    "pahali": 14500000
    },
    {
     "ad": "Evkaf",
     "m2": 35764,
     "yillik": 38.4,
     "ucuz": 1250000,
-    "pahali": 9900000,
-    "tahmin": 2
+    "pahali": 9900000
    },
    {
     "ad": "Ayazlı",
@@ -210,16 +208,14 @@
     "m2": 32908,
     "yillik": 40.4,
     "ucuz": 2250000,
-    "pahali": 9000000,
-    "tahmin": 1
+    "pahali": 9000000
    },
    {
     "ad": "Kurtuluş",
     "m2": 32443,
     "yillik": 39.2,
     "ucuz": 1300000,
-    "pahali": 15500000,
-    "tahmin": 1
+    "pahali": 15500000
    },
    {
     "ad": "Dumlupınar",
