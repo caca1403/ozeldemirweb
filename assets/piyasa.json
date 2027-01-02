@@ -1,5 +1,5 @@
 {
- "guncellendi": "2027-01-01",
+ "guncellendi": "2027-01-02",
  "kaynak": "emlakjet.com",
  "ppm2": {
   "Fatsa": 34000,
@@ -113,19 +113,19 @@
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
-     "a": 51685,
+     "a": 51916,
      "t": "unitPrice",
-     "r": 0.3262
+     "r": 0.3086
     },
     {
      "l": "Ort. Fiyat",
-     "a": 2842675,
+     "a": 3114960,
      "t": "totalPrice",
      "r": null
     },
     {
      "l": "Ort. Kira",
-     "a": 17457,
+     "a": 17581,
      "t": "totalPrice",
      "r": null
     }
@@ -161,19 +161,19 @@
    "istat": [
     {
      "l": "Ort. m² Fiyatı",
-     "a": 39598,
+     "a": 39757,
      "t": "unitPrice",
-     "r": 0.2197
+     "r": 0.2177
     },
     {
      "l": "Ort. Fiyat",
-     "a": 4949750,
+     "a": 4969625,
      "t": "totalPrice",
      "r": null
     },
     {
      "l": "Ort. Kira",
-     "a": 23175,
+     "a": 24081,
      "t": "totalPrice",
      "r": null
     }
